@@ -2,12 +2,6 @@
 
 public class RegularVehicleFactory : IVehicleFactory
 {
-    public ICar CreateCar()
-    {
-        return new RegularCar();
-    }
-    public IBike CreateBike()
-    {
-        return new RegularBike();
-    }
+    public ICar CreateCar() => new RegularCar();
+    public IBike CreateBike() => new RegularBike();
 }
